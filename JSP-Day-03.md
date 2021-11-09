@@ -125,6 +125,6 @@ JSP와 Servlet을 모두 사용하여 JSP는 겉으로 보이는 프레젠테이
 
 ##### 참고 링크  
 https://gmlwjd9405.github.io/2018/11/04/servlet-vs-jsp.html  
-(JSP와 Servlet)
+(JSP와 Servlet)  
 https://developer.mozilla.org/ko/docs/Web/HTTP/Basics_of_HTTP/MIME_types  
 (HTML에서의 MIME 타입(미디어 타입))
